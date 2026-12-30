@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+*.db
+.streamlit/secrets.toml
+uploads/
+outputs/
+
+.git_backup/
+
+.git_backup/
